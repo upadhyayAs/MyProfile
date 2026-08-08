@@ -890,7 +890,7 @@
     const email = document.getElementById('msg-email').value;
     const message = document.getElementById('msg-body').value;
 
-    if(EMAILJS_PUBLIC_KEY === "YOUR_PUBLIC_KEY"){
+    if(EMAILJS_PUBLIC_KEY === "Li72i7AxN4MZkudUt"){
       status.textContent = "Messaging isn't set up yet — see the EMAILJS_* placeholders in the code.";
       status.className = "msg-status err";
       return;
@@ -902,8 +902,8 @@
     const params = { from_name:name, from_email:email, message:message };
 
     try{
-      await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_NOTIFY_TEMPLATE, params);
-      await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_AUTOREPLY_TEMPLATE, params);
+      await emailjs.send(service_uz7xpoc, autoreply, params);
+      await emailjs.send(service_uz7xpoc, notify, params);
       status.textContent = "Sent — you'll hear back shortly, and a confirmation is on its way to your inbox.";
       status.className = "msg-status ok";
       this.reset();
