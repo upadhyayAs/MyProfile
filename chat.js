@@ -7,7 +7,7 @@
 //    a lot of personal-site chat traffic).
 // 2. In your Vercel project settings, add an Environment Variable:
 //      Name:  ANTHROPIC_API_KEY
-//      Value: <your key>
+//      Value: <Its added in varibale>
 // 3. Deploy. Vercel automatically turns this file into the
 //    endpoint POST /api/chat that index.html already calls.
 
