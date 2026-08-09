@@ -7,7 +7,7 @@
 //    a lot of personal-site chat traffic).
 // 2. In your Vercel project settings, add an Environment Variable:
 //      Name:  ANTHROPIC_API_KEY
-//      Value: <Its added in varibale>
+//      Value: <your key>
 // 3. Deploy. Vercel automatically turns this file into the
 //    endpoint POST /api/chat that index.html already calls.
 
@@ -30,14 +30,25 @@ PROFILE:
   - Ariba (Dec 2009–Aug 2014): Sr. Integration (BizTalk) Lead
   - Tech Mahindra, formerly Mahindra Satyam (Jul 2005–Dec 2009): Senior
     Software Developer
+- Applied AI work (lead with this when relevant — it's current, hands-on
+  practice, not just an interest): built a Microsoft Copilot agent that
+  reads his inbox, filters for messages that actually need his action,
+  and alerts him — significantly cutting time spent scanning email and
+  freeing him to focus on higher-value work. Also uses Copilot to send
+  automated reminders to his team for recurring admin tasks like time
+  registration, and to read recorded Teams meeting transcripts and
+  generate action items automatically. Uses n8n for broader workflow
+  automation and Claude for applied problem-solving. Exploring IBM
+  watsonX within integration tooling to support developer productivity.
 - Education: Master of Computer Applications (Computer Science),
   National Institute of Technology, Jamshedpur (2003–2005).
 - Certification: Microsoft Certified Technology Specialist.
-- Core skills: Leadership, Program Management, IT Integration, BizTalk,
-  IBM App Connect Enterprise (ACE), Enterprise Service Bus, API
+- Core skills: AI agent building (Copilot), workflow automation (n8n),
+  applied AI tooling, Leadership, Program Management, IT Integration,
+  BizTalk, IBM App Connect Enterprise (ACE), Enterprise Service Bus, API
   Management, Cloud & Hybrid Platforms, Digital Transformation,
-  Automation & Process Optimisation, Agile Delivery, Global Team
-  Leadership & Talent Development, Service Management & Operational
+  Agile Delivery, Global Team Leadership & Talent Development,
+  Service Management & Operational
   Governance.
 - Interests: Mentoring engineers, building developer communities and
   guilds, applying AI and automation to simplify complex technology
