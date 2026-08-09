@@ -12,7 +12,7 @@
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 <script src="https://assets.calendly.com/assets/external/widget.js" defer></script>
 <!-- EmailJS (free tier, sends + auto-replies to messages without a backend) -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <style>
   :root{
     --bg:#0D1321;
@@ -920,7 +920,7 @@
     }catch(err){
       console.error('EmailJS error:', err);
       const detail = (err && (err.text || err.message)) ? (err.text || err.message) : JSON.stringify(err);
-      status.textContent = "Send failed: Plesae send email directly at <upadhyay.ashwini@gmail.com>";
+      status.textContent = "Send failed: " + detail + " — or email directly at upadhyay.ashwini@gmail.com";
       status.className = "msg-status err";
     }
   });
