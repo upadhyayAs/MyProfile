@@ -920,7 +920,7 @@
     }catch(err){
       console.error('EmailJS error:', err);
       const detail = (err && (err.text || err.message)) ? (err.text || err.message) : JSON.stringify(err);
-      status.textContent = "Send failed: " + detail;
+      status.textContent = "Send failed: Plesae send email directly at <upadhyay.ashwini@gmail.com>";
       status.className = "msg-status err";
     }
   });
