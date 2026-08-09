@@ -123,6 +123,14 @@
     opacity:0.6;
   }
   .hero-inner{ position:relative; z-index:1; text-align:center; }
+  .profile-photo{
+    width:132px; height:132px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--accent);
+    box-shadow:0 0 0 6px var(--accent-soft), 0 8px 30px rgba(0,0,0,0.4);
+    margin-bottom:22px;
+  }
   .hero h1{
     font-size:clamp(2.4rem, 6vw, 4.2rem);
     font-weight:700;
@@ -450,6 +458,10 @@
     background:var(--bus-soft); color:var(--bus);
     display:flex; align-items:center; justify-content:center;
     font-family:var(--mono); font-size:0.8rem; font-weight:600;
+    overflow:hidden;
+  }
+  .chat-head .av img{
+    width:100%; height:100%; object-fit:cover;
   }
   .chat-head .title{ font-size:0.9rem; font-weight:600; }
   .chat-head .status{ font-size:0.72rem; color:var(--muted-dim); font-family:var(--mono); }
@@ -536,6 +548,7 @@
 <section class="hero">
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-inner">
+    <img src="images/profile.jpg" alt="Ashwini Upadhyay" class="profile-photo">
     <span class="eyebrow">ENGINEERING LEADER · AI-DRIVEN AUTOMATION · INDIA</span>
     <h1>Ashwini Upadhyay</h1>
     <p class="role">Modernizing enterprise integration with <strong>AI-driven automation</strong> — building Copilot agents that triage his inbox and turn meeting transcripts into action items. Leading a global ESB engineering team at DSV, building toward <strong>Head of Engineering</strong> and <strong>Director, AI Transformation</strong> roles.</p>
@@ -741,7 +754,7 @@
 
 <div id="chat-panel">
   <div class="chat-head">
-    <div class="av">AU</div>
+    <div class="av"><img src="/profile.jpg" alt="Ashwini Upadhyay"></div>
     <div>
       <div class="title">Ask about Ashwini</div>
       <div class="status">Answers from his profile</div>
